@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard 1 - Bank</title>
+    <link rel="stylesheet" href="./phase2.css">
+</head>
+<body class="bg-app">
+<div class="app app-bank">
+
+   
+    <aside class="side-nav">
+        <div class="nav-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+        </div>
+        <nav class="nav-icons">
+            <div class="icon-item active">🏠</div>
+            <div class="icon-item">💳</div>
+            <div class="icon-item">📊</div>
+            <div class="icon-item">💬</div>
+            <div class="icon-item">⚙️</div>
+            <div class="icon-item">🏆</div>
+        </nav>
+    </aside>
+
+    <main class="main-panel">
+        <header class="panel-header">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Payments updates</p>
+            </div>
+            <input type="text" class="search-input" placeholder="Search">
+        </header>
+
+      
+        <section class="card-row">
+            <article class="card card-small">
+                <p class="card-title">Transfer via<br>Card number</p>
+                <p class="card-amount">$1200</p>
+            </article>
+            <article class="card card-small">
+                <p class="card-title">Transfer<br>Other Banks</p>
+                <p class="card-amount">$150</p>
+            </article>
+            <article class="card card-small">
+                <p class="card-title">Transfer<br>Same Bank</p>
+                <p class="card-amount">$1500</p>
+            </article>
+            <article class="card card-small">
+                <p class="card-title">Transfer to<br>Other Bank</p>
+                <p class="card-amount">$1500</p>
+            </article>
+        </section>
+
+        
+        <section class="balance-section">
+            <h2>Balance</h2>
+            <p class="balance-amount">$1500</p>
+
+            <div class="chart">
+                <div class="bar-col"><div class="bar h20"></div><span>JAN</span></div>
+                <div class="bar-col"><div class="bar h40"></div><span>FEB</span></div>
+                <div class="bar-col"><div class="bar h80"></div><span>MAR</span></div>
+                <div class="bar-col"><div class="bar h60"></div><span>APR</span></div>
+                <div class="bar-col"><div class="bar h30"></div><span>MAY</span></div>
+                <div class="bar-col"><div class="bar h70"></div><span>JUN</span></div>
+                <div class="bar-col"><div class="bar h50"></div><span>JUL</span></div>
+                <div class="bar-col"><div class="bar h90"></div><span>AUG</span></div>
+                <div class="bar-col"><div class="bar h55"></div><span>SEP</span></div>
+                <div class="bar-col"><div class="bar h40"></div><span>OCT</span></div>
+                <div class="bar-col"><div class="bar h30"></div><span>NOV</span></div>
+            </div>
+        </section>
+
+      
+        <section class="history">
+            <h2>History</h2>
+            <p class="history-sub">Transactions of last 6 months</p>
+
+            <div class="history-row">
+                <div class="avatar small">A</div>
+                <div class="history-info">
+                    <p>Car Insurance</p>
+                    <span>10:42:23 AM</span>
+                </div>
+                <span class="history-amount">$350.00</span>
+                <span class="history-status">Completed</span>
+            </div>
+
+            <div class="history-row highlight">
+                <div class="avatar small red-bg">B</div>
+                <div class="history-info">
+                    <p>Loan</p>
+                    <span>12:42:00 PM</span>
+                </div>
+                <span class="history-amount">$1200.00</span>
+                <span class="history-status">Completed</span>
+            </div>
+
+            <div class="history-row">
+                <div class="avatar small">C</div>
+                <div class="history-info">
+                    <p>Online Payment</p>
+                    <span>10:42:23 AM</span>
+                </div>
+                <span class="history-amount">$154.00</span>
+                <span class="history-status">Completed</span>
+            </div>
+        </section>
+    </main>
+
+  
+    <aside class="right-panel">
+        <section class="right-top">
+            <div class="right-icons">
+                <span>📅</span>
+                <span>🔔</span>
+                <span>⬇️</span>
+            </div>
+            <div class="card card-credit">
+                <p class="card-number">4562 1122 4595 7852</p>
+                <p class="card-holder">CARD HOLDER</p>
+                <p class="card-brand">Mastercard</p>
+            </div>
+        </section>
+
+        <section class="right-list">
+            <h3>Recent Activities</h3>
+
+            <div class="right-item">
+                <div>
+                    <p>Water Bill</p>
+                    <span>Successfully</span>
+                </div>
+                <span class="right-amount">$120</span>
+            </div>
+            <div class="right-item">
+                <div>
+                    <p>Income Salary</p>
+                    <span>Received</span>
+                </div>
+                <span class="right-amount">$4500</span>
+            </div>
+            <div class="right-item">
+                <div>
+                    <p>Electric Bill</p>
+                    <span>Successfully</span>
+                </div>
+                <span class="right-amount">$150</span>
+            </div>
+            <div class="right-item">
+                <div>
+                    <p>Internet Bill</p>
+                    <span>Successfully</span>
+                </div>
+                <span class="right-amount">$60</span>
+            </div>
+        </section>
+
+        <section class="right-list">
+            <h3>Upcoming Payments</h3>
+            <div class="right-item">
+                <div>
+                    <p>Home Rent</p>
+                    <span>Pending</span>
+                </div>
+                <span class="right-amount">$1500</span>
+            </div>
+            <div class="right-item">
+                <div>
+                    <p>Car Insurance</p>
+                    <span>Pending</span>
+                </div>
+                <span class="right-amount">$150</span>
+            </div>
+        </section>
+    </aside>
+</div>
+</body>
+</html>
